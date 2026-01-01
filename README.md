@@ -1,0 +1,2 @@
+Welp, the end of december marks the end of AoC '25. Here are my solutions to the problems (The ones I managed to solve, at least). I hope to get better for next year. Also a lot of the files might jump straight to part-2 of the puzzles as I refactored the part-1 code into functions for part-2.
+This was a lot of fun ^ ^.
